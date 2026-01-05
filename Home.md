@@ -1,0 +1,1 @@
+For my wiki stuff related to aix ps/2 see https://github.com/rakslice/leaix/wiki
