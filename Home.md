@@ -1,1 +1,1 @@
-For my wiki stuff related to aix ps/2 see https://github.com/rakslice/leaix/wiki
+For my aix ps/2 wiki content see https://github.com/rakslice/leaix/wiki
